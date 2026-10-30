@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.pth
+*.pt
+*.ckpt
+*.nii
+*.nii.gz
+data/
+datasets/
+outputs/

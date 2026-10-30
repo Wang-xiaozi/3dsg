@@ -1,0 +1,6 @@
+# Dependencies for the standalone VolPRISM network and smoke test.
+# Select a PyTorch build appropriate for your CPU/CUDA installation first.
+torch==2.5.1
+monai==1.5.2
+timm==1.0.22
+numpy==1.26.4
